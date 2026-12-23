@@ -16,29 +16,56 @@
                     <thead>
                         <tr>
                             <th>NOME</th>
-                            <th>Preço</th>
+                            <th>PREÇO</th>
+                            <th>QUANTIDADE</th>
+                            <th></th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="campoAtivo">
+                                    <input type="text" id="name" placeholder="Nome do ativo" autocomplete="off">
+                            
+                                    <div id="sugestoes"></div>
+                                </div>
+                            </td>
+                
+                            <td>
+                                <input type="number" id="price" placeholder="Preço" step="0.01">
+                            </td>
+                
+                            <td>
+                                <input type="number" id="quantity" placeholder="Quantidade" step="any">
+                            </td>
+                
+                            <td>
+                                <button type="button" id="compras">Adicionar</button>
+                            </td>
+                
+                            <td>
+                                <button type="button" id="vendas">Vender</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <h3>HISTÓRICO DE OPERAÇÕES</h3>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>OPERAÇÃO</th>
+                            <th>ATIVO</th>
+                            <th>PREÇO</th>
                             <th>QUANTIDADE</th>
                         </tr>
                     </thead>
-                    <tbody class="dados">
-                        <tr>
-                                <td>
-                                    <input type="text" id="name" placeholder="Nome do ativo">
-                                </td>
-                                <td>
-                                    <input type="number" id="price" placeholder="Preço do ativo" step="">
-                                </td>
-                                <td>
-                                    <input type="number" id="quantity" placeholder="Quantidade do ativo">
-                                </td>
-                                <td>
-                                    <button   button type="submit" id="compras">Adcionar</button>
-                                </td>
-                                <td>
-                                    <button   button type="submit" id="vendas">Vender</button>
-                                </td>
-                        </tr>        
-                    </tbody>        
+                
+                    <tbody id="historico">
+                    </tbody>
                 </table>
             
                 

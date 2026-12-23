@@ -1,0 +1,22 @@
+.campoAtivo {
+    position: relative;
+}
+
+#sugestoes {
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    width: 100%;
+    background: white;
+    border: 1px solid #ccc;
+    z-index: 10;
+}
+
+.sugestao {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.sugestao:hover {
+    background-color: #eee;
+}
